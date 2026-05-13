@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+*.cover
+
+# Models (store in separate location)
+*.pkl
+*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+frontend/.next/
+frontend/out/
+
+# Logs
+*.log
+logs/
